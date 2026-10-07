@@ -52,7 +52,7 @@ class ShortCodes extends Module
     {
         $this->name = 'shortcodes';
         $this->tab = 'administration';
-        $this->version = '1.0.12';
+        $this->version = '1.0.13';
         $this->author = 'ZM40';
         $this->need_instance = 0;
         $this->bootstrap = true;
@@ -955,7 +955,7 @@ class ShortCodes extends Module
                         'label' => $this->l('Vérifier les mises à jour'),
                         'name' => 'ZM40_NET_ENABLED',
                         'is_bool' => true,
-                        'desc' => $this->l('Vérifie au maximum une fois par jour si une nouvelle version est disponible via l\'API publique de GitHub, et affiche les autres modules ZM40 depuis zm40.com. Requêtes anonymes : aucune donnée de votre boutique n\'est transmise. Décochez pour tout désactiver.'),
+                        'desc' => $this->l('Vérifie au maximum une fois par jour si une nouvelle version est disponible via l\'API publique de GitHub, et met à jour la liste des modules ZM40 depuis zm40.com. Requêtes anonymes : aucune donnée de votre boutique n\'est transmise. Décoché, plus aucun appel réseau ; la liste reste affichée telle quelle.'),
                         'values' => [
                             ['id' => 'ZM40_NET_ENABLED_on', 'value' => 1, 'label' => $this->l('Oui')],
                             ['id' => 'ZM40_NET_ENABLED_off', 'value' => 0, 'label' => $this->l('Non')],

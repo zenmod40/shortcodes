@@ -224,10 +224,10 @@
 
 {* ===== Onglet 3 : ÉCOSYSTÈME ZM40 ===== *}
 <div class="zm40-tab-content" data-content="ecosystem">
-    {$form_ecosystem nofilter}
-
-    {* Autres modules ZM40 (depuis le feed) *}
+    {* Autres modules ZM40 (depuis le feed), puis l'interrupteur réseau en bas *}
     {include file="module:shortcodes/views/templates/admin/_partials/zm40_modules.tpl"}
+
+    {$form_ecosystem nofilter}
 </div>
 
 {* Panel « libre & open source » + prestations — toujours en bas, visible quel que soit l'onglet actif *}
