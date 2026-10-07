@@ -113,7 +113,7 @@
         <i class="icon icon-book"></i>{l s='Guide d\'utilisation' mod='shortcodes'}
     </li>
     <li data-tab="ecosystem">
-        <i class="icon icon-globe"></i>{l s='Écosystème ZM40' mod='shortcodes'}
+        <i class="icon icon-th-large"></i>{l s='Modules ZM40' mod='shortcodes'}
     </li>
 </ul>
 
@@ -222,10 +222,11 @@
     </div>
 </div>
 
-{* ===== Onglet 3 : ÉCOSYSTÈME ZM40 ===== *}
+{* ===== Onglet 3 : MODULES ZM40 ===== *}
 <div class="zm40-tab-content" data-content="ecosystem">
     {* Autres modules ZM40 (depuis le feed), puis l'interrupteur réseau en bas *}
     {include file="module:shortcodes/views/templates/admin/_partials/zm40_modules.tpl"}
+    {if !isset($zm40_modules) || !$zm40_modules|@count}<div class="panel"><p style="margin:0">{l s='Aucun module à afficher pour le moment.' mod='shortcodes'}</p></div>{/if}
 
     {$form_ecosystem nofilter}
 </div>
